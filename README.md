@@ -1,20 +1,20 @@
-# Ondara Tokyo Night Day for Omarchy
+# Ondara Shibuya Day for Omarchy
 
-The **Tokyo Night Day** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Tokyo Night Day**
 (light), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Tokyo Night Day](backgrounds/0-0_5-rooftop-morning.jpg)
+![Ondara Shibuya Day](backgrounds/0-0_5-rooftop-morning.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-tokyo-night-day-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-shibuya-day-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-tokyo-night-day
+omarchy theme set ondara-shibuya-day
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
